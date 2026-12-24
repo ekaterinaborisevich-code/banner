@@ -8,40 +8,50 @@
   <script src="https://consent.dev.datenschutzpartner.ch/app.js?apiKey=6eb1fec4d7b6992ec08924c8ee4f637853fd23157e590841&amp;domain=5b5738f" referrerpolicy="origin"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=DM+Serif+Display&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    :root { --sans:"Jost","Century Gothic",system-ui,sans-serif; --serif:"Cormorant Garamond",Georgia,serif; --ink:#1b1b1b; --paper:#fbf9f6; --accent:#a8322d; }
+    :root { --teal:#143a43; --teal2:#1f3941; --gold:#e2af63; --bar:#dbb270; --cream:#f6f1e8;
+      --cond:"Barlow Semi Condensed","Arial Narrow",sans-serif; --sans:"Inter",system-ui,sans-serif; --serif:"DM Serif Display",Georgia,serif; }
     * { box-sizing:border-box; margin:0; }
-    body { font-family:var(--serif); font-size:1.05rem; letter-spacing:.04em; color:var(--ink); background:var(--paper); }
-    .announce { background:var(--accent); color:#fff; text-align:center; padding:.7rem 1rem; font:500 .75rem/1.5 var(--sans); letter-spacing:.2em; text-transform:uppercase; }
-    header { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding:1.2rem 2rem; border-bottom:1px solid #e4dfd8; }
-    header .logo { font-family:var(--sans); font-weight:500; font-size:1.8rem; letter-spacing:.35em; text-decoration:none; color:inherit; }
-    header nav a { font:500 .75rem var(--sans); letter-spacing:.2em; text-transform:uppercase; color:inherit; text-decoration:none; margin-right:1.2rem; }
-    header .right { text-align:right; font:500 .75rem var(--sans); letter-spacing:.2em; text-transform:uppercase; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.2rem; padding:2rem; max-width:1200px; margin:0 auto; }
-    .tile { aspect-ratio:4/5; display:flex; align-items:center; justify-content:center; text-decoration:none; color:var(--ink); }
-    .tile span { background:#fff; border-radius:999px; padding:2.2rem 1.6rem; font:500 .72rem var(--sans); letter-spacing:.2em; text-transform:uppercase; text-align:center; }
-    .t1{background:#e9c8c4}.t2{background:#d9dccf}.t3{background:#f1e2bd}.t4{background:#cfd8e3}.t5{background:#e3d3e8}.t6{background:#d8e6dc}
-    footer { text-align:center; padding:2.5rem 1rem; border-top:1px solid #e4dfd8; font:500 .75rem var(--sans); letter-spacing:.15em; }
-    footer a { color:inherit; margin:0 .8rem; }
-    footer p { margin-top:1rem; color:#777; }
-    @media (max-width:600px){ header{padding:1rem} header nav{display:none} header{grid-template-columns:1fr auto 1fr} }
+    body { font-family:var(--sans); background:var(--cream); color:var(--teal); line-height:1.5; }
+    a { color:inherit; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .announce { background:var(--bar); color:#fff; text-align:center; padding:.6rem 1rem; font-size:.95rem; text-transform:uppercase; }
+    header { background:var(--teal); color:var(--gold); padding:1rem 1.5rem 1.4rem; text-align:center; }
+    .util { display:flex; justify-content:flex-end; flex-wrap:wrap; font:700 .85rem var(--cond); text-transform:uppercase; }
+    .util a { padding:0 .8rem; border-left:1px solid var(--gold); }
+    .util a:first-child { border-left:0; }
+    .logo { display:inline-block; margin:1rem 0 1.2rem; font:400 2.8rem/1 var(--serif); letter-spacing:.02em; }
+    nav.main { display:flex; justify-content:center; flex-wrap:wrap; gap:.6rem 2.4rem; font:700 1.1rem var(--cond); text-transform:uppercase; }
+    .hero { display:grid; grid-template-columns:1fr 1fr; }
+    .hero section { min-height:460px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#fff; padding:2rem; }
+    .h1a { background:radial-gradient(circle at 30% 20%,#8c2f2b,#3b1715 75%); }
+    .h1b { background:radial-gradient(circle at 70% 30%,#35606a,#10282e 75%); }
+    .hero h2 { font:700 2.8rem/1.15 var(--cond); text-transform:uppercase; max-width:16ch; }
+    .hero p { max-width:42ch; margin:1rem 0 1.5rem; font-weight:500; }
+    .btn { border:1px solid #fff; padding:.7rem 2.2rem; font-weight:500; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; padding:1.5rem; }
+    .tile { aspect-ratio:1; display:flex; align-items:center; justify-content:center; color:#fff; font:700 1.6rem var(--cond); text-transform:uppercase; text-align:center; padding:1rem; }
+    .t1 { background:#6d2a27; } .t2 { background:#2c5660; } .t3 { background:#a87c3c; } .t4 { background:#3f5a45; }
+    footer { background:var(--teal2); color:var(--gold); text-align:center; padding:2.5rem 1rem; font:700 1rem var(--cond); text-transform:uppercase; }
+    footer a { margin:0 1rem; }
+    footer p { margin-top:1.2rem; color:#fff; font:400 .85rem var(--sans); text-transform:none; }
+    @media (max-width:700px) { .hero { grid-template-columns:1fr; } .hero section { min-height:340px; } .logo { font-size:2.2rem; } .util { justify-content:center; } nav.main { gap:.5rem 1.2rem; } }
   </style>
 </head>
 <body>
   <div class="announce">Testseite: nur Demo-Inhalte</div>
   <header>
-    <nav><a href="#about">Über uns</a></nav>
+    <div class="util"><a href="#about">Über uns</a><a href="/banner/">EN</a><a href="#">Warenkorb (0)</a></div>
     <a class="logo" href="/banner/de/">BANNER</a>
-    <div class="right"><a href="/banner/" style="color:inherit;text-decoration:none;margin-right:1.2rem">EN</a>Warenkorb</div>
+    <nav class="main"><a href="#">Weihnachten</a><a href="#">Mode</a><a href="#">Kochbücher</a><a href="#">Kunst</a><a href="#">Gastgeben</a><a href="#">Vintage</a></nav>
   </header>
-  <main class="grid">
-    <a class="tile t1" href="#"><span>Weihnachten</span></a>
-    <a class="tile t2" href="#"><span>Mode</span></a>
-    <a class="tile t3" href="#"><span>Kochbücher</span></a>
-    <a class="tile t4" href="#"><span>Kunst</span></a>
-    <a class="tile t5" href="#"><span>Gastgeben</span></a>
-    <a class="tile t6" href="#"><span>Vintage</span></a>
+  <main>
+    <div class="hero">
+      <section class="h1a"><h2>Unsere Weihnachtszeit mit besonderen Aromen</h2><p>Eine kleine Auswahl an Demo-Geschenken für die dunkle Jahreszeit.</p><a class="btn" href="#">Zu Weihnachten</a></section>
+      <section class="h1b"><h2>Kochbücher &amp; Kunst</h2><p>Neue Demo-Artikel für den Küchentisch und die Wand.</p><a class="btn" href="#">Hier einkaufen</a></section>
+    </div>
+    <div class="grid"><a class="tile t1" href="#"><span>Weihnachten</span></a><a class="tile t2" href="#"><span>Mode</span></a><a class="tile t3" href="#"><span>Kochbücher</span></a><a class="tile t4" href="#"><span>Kunst</span></a></div>
   </main>
   <footer id="about">
     <a href="#">Datenschutzerklärung</a>
